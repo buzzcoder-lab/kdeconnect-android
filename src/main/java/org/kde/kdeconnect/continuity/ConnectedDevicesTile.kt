@@ -19,7 +19,7 @@ class ConnectedDevicesTile : TileService() {
         }
 
         qsTile?.apply {
-            label = "Connected Devices"
+            label = "Devices ($count)"
             subtitle = if (count == 0) {
                 "No connected devices"
             } else {
